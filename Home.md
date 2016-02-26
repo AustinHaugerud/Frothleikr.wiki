@@ -9,3 +9,5 @@ Get Started
 [Buffer Seekers](https://github.com/AustinHaugerud/Frothleikr/wiki/Buffer-Seekers)
 
 [Floating Point Types](https://github.com/AustinHaugerud/Frothleikr/wiki/Floating-Point-Types)
+
+[Archives](https://github.com/AustinHaugerud/Frothleikr/wiki/Archives)
