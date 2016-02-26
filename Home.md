@@ -7,3 +7,5 @@ Get Started
 [Using Buffers](https://github.com/AustinHaugerud/Frothleikr/wiki/Using-Buffers-in-Frothleikr)
 
 [Buffer Seekers](https://github.com/AustinHaugerud/Frothleikr/wiki/Buffer-Seekers)
+
+[Floating Point Types](https://github.com/AustinHaugerud/Frothleikr/wiki/Floating-Point-Types)
